@@ -1,0 +1,29 @@
+test_safety_net_flagged_even_above_capacity (test_components.TestAllocator.test_safety_net_flagged_even_above_capacity) ... ok
+test_score_only_volume (test_components.TestAllocator.test_score_only_volume) ... ok
+test_volume_and_priority (test_components.TestAllocator.test_volume_and_priority) ... ok
+test_ci_rule_is_never_stricter_than_point_rule (test_components.TestGate.test_ci_rule_is_never_stricter_than_point_rule) ... ok
+test_small_groups_are_insufficient_data (test_components.TestGate.test_small_groups_are_insufficient_data) ... ok
+test_unrecalibrated_model_is_blocked (test_components.TestGate.test_unrecalibrated_model_is_blocked) ... ok
+test_missing_column_rejected (test_components.TestIngest.test_missing_column_rejected) ... ok
+test_nan_predictor_is_imputed_not_quarantined (test_components.TestIngest.test_nan_predictor_is_imputed_not_quarantined) ... ok
+test_quarantine_reasons_and_pass_rate (test_components.TestIngest.test_quarantine_reasons_and_pass_rate) ... ok
+test_contributions_sum_to_logit_and_drivers_are_positive (test_components.TestModel.test_contributions_sum_to_logit_and_drivers_are_positive) ... ok
+test_interval_brackets_score_after_recalibration (test_components.TestModel.test_interval_brackets_score_after_recalibration) ... ok
+test_matches_independent_reference_implementation (test_components.TestModel.test_matches_independent_reference_implementation) ... ok
+test_intercept_first_then_slope (test_components.TestRecalibration.test_intercept_first_then_slope) ... ok
+test_irls_recovers_known_coefficients (test_components.TestRecalibration.test_irls_recovers_known_coefficients) ... ok
+test_api_score_health_dashboard (test_system.TestSystem.test_api_score_health_dashboard) ... ok
+test_batch_flags_audit_and_explanations (test_system.TestSystem.test_batch_flags_audit_and_explanations) ... ok
+test_blocked_release_keeps_previous_model (test_system.TestSystem.test_blocked_release_keeps_previous_model) ... ok
+test_monitor_flags_drift_but_not_baseline (test_system.TestSystem.test_monitor_flags_drift_but_not_baseline) ... ok
+test_no_network_imports (test_system.TestSystem.test_no_network_imports) ... ok
+test_partitions_are_disjoint (test_system.TestSystem.test_partitions_are_disjoint) ... ok
+test_release_registers_versioned_model (test_system.TestSystem.test_release_registers_versioned_model) ... ok
+test_reproducibility_same_seed_same_output (test_system.TestSystem.test_reproducibility_same_seed_same_output) ... ok
+test_rules_only_fallback_when_no_model (test_system.TestSystem.test_rules_only_fallback_when_no_model) ... ok
+test_schema_failure_rejects_batch (test_system.TestSystem.test_schema_failure_rejects_batch) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 4.173s
+
+OK

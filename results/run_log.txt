@@ -1,0 +1,13 @@
+[   1.7s] release: RELEASE equipp-logistic-b4768d44
+[  13.5s] E1 done
+[  37.8s] E2 done
+[  90.8s] E3 done
+[ 107.4s] E4 done
+[ 114.1s] E5 done
+[ 238.0s] E6 done
+[ 241.1s] scale 1000 0.02 s
+[ 241.3s] scale 10000 0.06 s
+[ 242.8s] scale 100000 0.5 s
+[ 250.3s] scale 500000 2.57 s
+[ 265.1s] scale 1000000 4.93 s
+[ 269.2s] ALL DONE {'FR-01': 'MET', 'FR-02': 'MET', 'FR-03': 'MET', 'MR-01': 'MET', 'MR-02': 'MET', 'MR-03': 'MET', 'FR-04': 'MET', 'FR-05': 'MET', 'FR-06': 'MET', 'SR-01': 'MET', 'NFR-01': 'MET', 'NFR-02': 'MET', 'NFR-03': 'MET', 'NFR-04': 'NOT MET', 'NFR-05': 'MET'}

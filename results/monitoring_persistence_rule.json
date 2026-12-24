@@ -1,0 +1,22 @@
+{
+ "coding": {
+  "detection_rate": 1.0,
+  "median_delay_months": 0.0
+ },
+ "none": {
+  "runs_with_any_alert": 0.0,
+  "alert_rate_per_month": 0.0
+ },
+ "prior_shift": {
+  "detection_rate": 1.0,
+  "median_delay_months": 1.0
+ },
+ "slope_decay": {
+  "detection_rate": 1.0,
+  "median_delay_months": 1.0
+ },
+ "subgroup_shift": {
+  "detection_rate": 0.3,
+  "median_delay_months": 3.5
+ }
+}
