@@ -10,7 +10,7 @@ from equipp.model import reference_model
 from equipp.recalibrate import recalibrate
 
 
-"""class TestIngest(unittest.TestCase):          # FR-01
+class TestIngest(unittest.TestCase):          # FR-01
     def test_quarantine_reasons_and_pass_rate(self):
         df = cohort(5000).drop(columns=["p_true"]); df["patient_id"] = df["patient_id"].astype(object)
         df.loc[0, "patient_id"] = None; df.loc[1, "cesarean"] = 5; df.loc[3, "patient_id"] = df.loc[2, "patient_id"]
@@ -56,7 +56,7 @@ class TestRecalibration(unittest.TestCase):   # FR-03
         w, _ = logit_fit(X, y); self.assertTrue(np.allclose(w, [-1, 0.8, -0.5], atol=0.06))
 
 
-class TestAllocator(unittest.TestCase):  """     # FR-04, SR-01
+class TestAllocator(unittest.TestCase):     # FR-04, SR-01
     def test_volume_and_priority(self):
         df = cohort(10000); sn = safety_net(df); sc = np.random.default_rng(0).random(len(df))
         f, over = allocate(sc, sn, 0.20); self.assertAlmostEqual(f.flag.mean(), 0.20, delta=0.01)
