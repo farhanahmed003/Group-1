@@ -4,7 +4,7 @@
 software behaviour and say nothing about clinical validity.
 
 - **Repository:** `<INSERT GITHUB URL>`  **Final commit / tag:** `<INSERT COMMIT ID OR TAG>` (the submitted ZIP matches this commit)
-- **Group:** MEMMBER1 (RASHAD)`
+- **Group:** MEMMBER1 (RASHAD)` MEMBER2 (JEGAN SIVAJI)
 
 ## What it does
 EquiPP implements the Part 1 design: ingest discharge records (FR-01) -> versioned logistic risk model (FR-02) ->
