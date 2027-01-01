@@ -6,6 +6,11 @@ from .model import RiskModel
 
 
 def _fit(ref, X, y, level):
+    """Fit the selected recalibration method.
+    Intercept adjustment preserves existing coefficients.
+    Logistic recalibration adjusts intercept and slope.
+    Full refitting uses ridge regularisation.
+    """
     lp = X @ ref.beta + ref.intercept
     if level == "intercept":
         w, cov = logit_fit(np.empty((len(y), 0)), y, offset=lp)

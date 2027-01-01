@@ -44,5 +44,8 @@ def ingest(df):
 
 
 def impute(df):
+    """Replace missing predictor values with 0.0,
+    representing 'not recorded', without modifying
+    the original input DataFrame."""
     out = df.copy(); out[C.FEATURES] = out[C.FEATURES].fillna(0.0)
     return out
