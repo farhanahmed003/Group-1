@@ -56,7 +56,7 @@ class TestRecalibration(unittest.TestCase):   # FR-03
         w, _ = logit_fit(X, y); self.assertTrue(np.allclose(w, [-1, 0.8, -0.5], atol=0.06))
 
 
-class TestAllocator(unittest.TestCase):       # FR-04, SR-01
+class TestAllocator(unittest.TestCase):     # FR-04, SR-01
     def test_volume_and_priority(self):
         df = cohort(10000); sn = safety_net(df); sc = np.random.default_rng(0).random(len(df))
         f, over = allocate(sc, sn, 0.20); self.assertAlmostEqual(f.flag.mean(), 0.20, delta=0.01)
