@@ -64,9 +64,3 @@ production target. See the report, Sections 4-5.
 Commit with your university e-mail from your own GitHub account; do not commit credentials or virtual environments. After the final
 commit, record its ID above, build the ZIP from that commit (`git archive -o Group_N.zip HEAD`) and submit it via Moodle.
 ...
-# What it does
-EquiPP implements the Part 1 design: ingest discharge records (FR-01) -> versioned logistic risk model (FR-02) ->
-intercept-first local recalibration with cross-validated acceptance (FR-03) -> subgroup calibration/discrimination gate before
-release (MR-02) -> safety-net rules (SR-01) + capacity-based flagging (FR-04) -> per-patient drivers and risk interval (FR-05)
--> navigator API/dashboard (NFR-03) -> audit log of decisions (FR-06) -> monthly monitoring with thresholds (NFR-04),
-rules-only fallback (NFR-02) and versioned, seeded runs (NFR-05). Part 1 requirement IDs are used throughout.
